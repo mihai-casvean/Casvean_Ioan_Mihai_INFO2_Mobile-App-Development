@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/setari_safealert"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/adauga_contacte_max_5"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etNumeContact"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/nume"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/etNumarContact"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/numar_de_telefon"
+        android:inputType="phone" />
+
+    <Button
+        android:id="@+id/btnAdaugaContact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/salveaza_contactul"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/timp_de_inactivitate_senzor"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etTimpInactivitate"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/minute_ex_15"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/btnSalveazaSetari"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/aplica_setarile" />
+
+    <TextView
+        android:id="@+id/txtViewContacte"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/contacte"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <ListView
+        android:id="@+id/ListaContacteView"
+        android:layout_width="match_parent"
+        android:layout_height="183dp" />
+
+</LinearLayout>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SOS Alert</string>
+    <string name="sos">SOS</string>
+    <string name="sos_alert">SOS Alert</string>
+    <string name="setari_safealert">Setari SafeAlert</string>
+    <string name="adaug_contact_max_5">Adaugă Contact (Max 5)</string>
+    <string name="nume">Nume</string>
+    <string name="numar_de_telefon">Numar de telefon</string>
+    <string name="salveaza_contactul">Salveaza Contactul</string>
+    <string name="timp_de_inactivitate_senzor">Timp de inactivitate (Senzor)</string>
+    <string name="minute_ex_15">Minute (ex: 15)</string>
+    <string name="aplica_setarile">Aplica Setarile</string>
+    <string name="inactivitate">Inactivitate</string>
+    <string name="adauga_contacte_max_5">Adauga Contacte (Max 5)</string>
+    <string name="contacte">Contacte</string>
+</resources>
